@@ -275,6 +275,13 @@ for (const k of [
   "2018/05/IMG_3773.jpg",
 ]) if (existsSync(join(RAW_MEDIA, k))) usedMedia.add(k);
 
+// banners do hero recriados sem texto (gerados no Codex) — não vêm do WordPress, já vivem em /media-src
+for (const k of [
+  "2026/12/hero-estacionamento-auditorios-recife.jpg",
+  "2026/12/hero-palestrante-auditorio-recife.jpg",
+  "2026/12/hero-treinamento-espaco-inspirador.jpg",
+]) if (existsSync(join("media-src", k))) usedMedia.add(k);
+
 // copia só a mídia usada para /media-src (fonte versionada do pipeline)
 let copied = 0;
 for (const key of usedMedia) {

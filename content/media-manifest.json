@@ -2176,5 +2176,53 @@
   "alpha": false,
   "color": "#082858",
   "og": "/media/og/2019-01-topo-imagem-auditoriosrecife.jpg"
+ },
+ "2026/12/hero-treinamento-espaco-inspirador.jpg": {
+  "type": "image",
+  "w": 1921,
+  "h": 819,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1921
+  ],
+  "base": "/media/2026/12/hero-treinamento-espaco-inspirador",
+  "alpha": false,
+  "color": "#181848",
+  "og": "/media/og/2026-12-hero-treinamento-espaco-inspirador.jpg"
+ },
+ "2026/12/hero-palestrante-auditorio-recife.jpg": {
+  "type": "image",
+  "w": 1921,
+  "h": 819,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1921
+  ],
+  "base": "/media/2026/12/hero-palestrante-auditorio-recife",
+  "alpha": false,
+  "color": "#082848",
+  "og": "/media/og/2026-12-hero-palestrante-auditorio-recife.jpg"
+ },
+ "2026/12/hero-estacionamento-auditorios-recife.jpg": {
+  "type": "image",
+  "w": 1921,
+  "h": 819,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1921
+  ],
+  "base": "/media/2026/12/hero-estacionamento-auditorios-recife",
+  "alpha": false,
+  "color": "#181848",
+  "og": "/media/og/2026-12-hero-estacionamento-auditorios-recife.jpg"
  }
 }

@@ -35,12 +35,45 @@ const bannerPreload = (key: string) => preloadImage(key, BANNER_SIZES);
 const showcase = [...rooms].sort((a, b) => Number(b.featured) - Number(a.featured) || b.capacity - a.capacity);
 
 /* =================================================================== HOME */
-const SLIDES = [
-  { key: "2025/01/Banner-Estacionamento-para-clientesok.jpg", alt: "Estacionamento disponível para clientes do Auditórios Recife", href: "" },
-  { key: "2024/10/banner-por-que-realizar-o-seu-evento-no-auditorios-recife.jpg", alt: "Por que realizar seu evento no Auditórios Recife?", href: "/por-que-realizar-seu-evento-no-auditorios-recife-e-a-melhor-escolha/" },
-  { key: "2020/07/Banner-Um-espaco-inspirador2.png", alt: "Faça seu evento em um espaço inspirador", href: "/locacao-auditorios/" },
+/**
+ * Banners do hero: as artes originais tinham o texto "queimado" na imagem.
+ * Foram recriadas sem texto (Codex) e o texto virou HTML real — lido por Google e IAs.
+ * side: lado em que o texto fica no desktop (o lado "limpo" da arte).
+ * focus: recorte da imagem no celular, onde a arte fica em cima e o texto embaixo.
+ */
+type Slide = {
+  key: string; alt: string; side: "start" | "end"; focus: string; mod?: string;
+  title: ReturnType<typeof html>; text: string; note?: string;
+  cta: { label: string; href: string; external?: boolean };
+};
+const SLIDES: Slide[] = [
+  {
+    key: "2026/12/hero-estacionamento-auditorios-recife.jpg",
+    alt: "Cliente sorrindo e fazendo sinal de positivo no estacionamento do Auditórios Recife, no Espinheiro",
+    side: "start", focus: "78% 50%", mod: "park",
+    title: html`Estacionamento <span class="slide__sub">disponível para clientes</span>`,
+    text: "São 35 vagas no próprio local, no Espinheiro, para quem vem ao seu curso, treinamento ou evento.",
+    note: "*Consulte a tabela de preço.",
+    cta: { label: "Consultar valores", href: whatsappUrl("Olá! Gostaria de saber os valores do estacionamento do Auditórios Recife."), external: true },
+  },
+  {
+    key: "2026/12/hero-palestrante-auditorio-recife.jpg",
+    alt: "Palestrante com microfone em auditório com cadeiras universitárias no Auditórios Recife",
+    side: "end", focus: "30% 50%",
+    title: html`Por que realizar seu evento no <span class="slide__hl">Auditórios Recife?</span>`,
+    text: `Auditórios e salas de ${minCap} a ${maxCap} pessoas no Espinheiro, com projetor, som, Wi-Fi, café e água inclusos. Proposta em até 1 hora.`,
+    cta: { label: "Conhecer os motivos", href: "/por-que-realizar-seu-evento-no-auditorios-recife-e-a-melhor-escolha/" },
+  },
+  {
+    key: "2026/12/hero-treinamento-espaco-inspirador.jpg",
+    alt: "Instrutora apresentando treinamento em sala com quadro branco",
+    side: "end", focus: "22% 50%",
+    title: html`Faça seu evento em um espaço <span class="slide__hl">inspirador</span>`,
+    text: "Salas de treinamento, reunião e auditórios climatizados para cursos, palestras e workshops em Recife.",
+    cta: { label: "Ver auditórios e salas", href: "/locacao-auditorios/" },
+  },
 ];
-const SLIDE_SIZES = "(min-width: 90rem) 90rem, 100vw";
+const SLIDE_SIZES = "100vw";
 
 const secHead = (o: { pre: string; title: string; lead?: string; id: string; light?: boolean }) => html`<header class="shead${o.light ? " shead--light" : ""}">
   <h2 class="shead__title" id="${o.id}"><span class="shead__pre">${o.pre}</span> <span class="shead__main">${o.title}</span></h2>
@@ -67,13 +100,20 @@ export function home(): string {
       ),
     },
     [
-      // 1. slider de banners (os mesmos do site original)
+      // 1. slider de banners (artes do site original recriadas sem texto + texto em HTML)
       html`<section class="slider" aria-roledescription="carrossel" aria-label="Destaques" data-slider>
   <div class="slider__track" data-slider-track>
-    ${SLIDES.map((s, i) => {
-      const img = picture(s.key, { alt: s.alt, sizes: SLIDE_SIZES, priority: i === 0, width: 1349 });
-      return html`<div class="slide" role="group" aria-roledescription="slide" aria-label="${i + 1} de ${SLIDES.length}" data-slide>${s.href ? html`<a href="${s.href}">${img}</a>` : img}</div>`;
-    })}
+    ${SLIDES.map((s, i) => html`<div class="slide slide--${s.side}${s.mod ? ` slide--${s.mod}` : ""}" role="group" aria-roledescription="slide" aria-label="${i + 1} de ${SLIDES.length}" style="--focus: ${s.focus}" data-slide>
+      ${picture(s.key, { alt: s.alt, sizes: SLIDE_SIZES, priority: i === 0, width: 1600, class: "slide__media" })}
+      <div class="slide__in">
+        <div class="slide__copy">
+          <h2 class="slide__title">${s.title}</h2>
+          <p class="slide__text">${s.text}</p>
+          ${s.note ? html`<p class="slide__note">${s.note}</p>` : ""}
+          <a class="btn btn--accent slide__cta" href="${s.cta.href}"${s.cta.external ? raw(' target="_blank" rel="noopener"') : ""}>${s.cta.label} ${icon("arrow")}</a>
+        </div>
+      </div>
+    </div>`)}
   </div>
   <button class="slider__btn slider__btn--prev" type="button" aria-label="Banner anterior" data-slider-prev>${icon("chevron-left")}</button>
   <button class="slider__btn slider__btn--next" type="button" aria-label="Próximo banner" data-slider-next>${icon("chevron")}</button>

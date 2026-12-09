@@ -218,7 +218,7 @@ main:focus { outline: none; }
 
 /* ---------------------------------------------------------- slider (home) */
 .slider { position: relative; background: var(--navy); }
-.slider__track { display: flex; max-width: 90rem; margin-inline: auto; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.slider__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
 .slider__track::-webkit-scrollbar { display: none; }
 .slide { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; aspect-ratio: 1349 / 575; position: relative; overflow: hidden; }
 .slide > a, .slide picture { display: block; width: 100%; height: 100%; }
@@ -227,8 +227,8 @@ main:focus { outline: none; }
 .slider__btn { position: absolute; top: 50%; translate: 0 -50%; width: 3.25rem; height: 3.25rem; border-radius: 50%; border: 0; display: grid; place-items: center; background: rgb(20 26 59 / 0.45); color: var(--white); cursor: pointer; backdrop-filter: blur(6px); transition: background-color 0.2s, transform 0.2s var(--ease); }
 .slider__btn:hover { background: var(--orange); color: var(--navy); }
 .slider__btn:active { transform: scale(0.92); }
-.slider__btn--prev { left: max(1rem, calc(50% - 44rem)); }
-.slider__btn--next { right: max(1rem, calc(50% - 44rem)); }
+.slider__btn--prev { left: clamp(0.75rem, 1.6vw, 2rem); }
+.slider__btn--next { right: clamp(0.75rem, 1.6vw, 2rem); }
 .slider__dots { position: absolute; left: 0; right: 0; bottom: 4.25rem; display: flex; justify-content: center; gap: 0.5rem; }
 .slider__dots button { width: 0.75rem; height: 0.75rem; padding: 0; border: 0; border-radius: 999px; background: rgb(255 255 255 / 0.55); cursor: pointer; overflow: hidden; transition: width 0.4s var(--ease), background-color 0.2s; box-shadow: 0 1px 6px rgb(0 0 0 / 0.25); }
 .slider__dots button[aria-selected="true"] { width: 2.75rem; background: rgb(255 255 255 / 0.45); }
@@ -238,6 +238,39 @@ main:focus { outline: none; }
 @keyframes dot { from { width: 0; } to { width: 100%; } }
 @media (max-width: 60rem) { .slider__dots { bottom: 0.75rem; } }
 @media (max-width: 40rem) { .slider__btn { display: none; } }
+
+/* texto dos banners em HTML (antes era parte da imagem): arte sem texto ao fundo, copy no lado "limpo" */
+/* largura total da tela; em monitores muito largos a altura é limitada e a arte é recortada em cima/embaixo */
+.slide { container-type: inline-size; max-height: min(52rem, 86svh); }
+.slide__media { position: absolute; inset: 0; z-index: 0; }
+.slide::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.slide--start::after { background: linear-gradient(90deg, rgb(20 26 59 / 0.5), transparent 50%); }
+.slide--end::after { background: linear-gradient(270deg, rgb(20 26 59 / 0.6), transparent 55%); }
+.slide__in { position: relative; z-index: 1; height: 100%; display: flex; align-items: center; padding: 2.5rem max(5.5rem, 7cqi) 4.75rem; }
+.slide--end .slide__in { justify-content: flex-end; }
+.slide--park .slide__in { align-items: flex-end; }
+.slide__copy { max-width: min(40rem, 40%); color: var(--white); }
+.slide__title { font-family: var(--f-display); font-weight: 800; font-size: clamp(1.9rem, 0.4rem + 2.9cqi, 3.4rem); line-height: 1.02; letter-spacing: -0.03em; text-wrap: balance; }
+.slide__hl { color: var(--orange-2); }
+.slide--park .slide__title { font-size: 3.9cqi; text-transform: uppercase; letter-spacing: -0.02em; line-height: 0.95; }
+.slide__sub { display: block; margin-top: 0.45rem; font-size: clamp(1.1rem, 0.5rem + 1.1cqi, 1.6rem); font-weight: 600; letter-spacing: 0; line-height: 1.15; text-transform: none; }
+.slide__text { margin-top: 1rem; font-size: clamp(1rem, 0.8rem + 0.4cqi, 1.2rem); line-height: 1.5; color: rgb(255 255 255 / 0.88); max-width: 40ch; }
+.slide__note { margin-top: 0.45rem; font-size: var(--step--1); font-weight: 600; color: var(--orange-2); }
+.slide__cta { margin-top: 1.4rem; }
+@media (max-width: 64rem) {
+  /* celular e tablet: arte em cima (recorte no assunto), texto legível embaixo */
+  .slide { aspect-ratio: auto; max-height: none; display: flex; flex-direction: column; background: var(--navy); }
+  .slide::after { content: none; }
+  .slide .slide__media { position: relative; inset: auto; height: auto; aspect-ratio: 21 / 9; flex: none; }
+  .slide__media img { object-position: var(--focus, center); }
+  .slide__in, .slide--end .slide__in, .slide--park .slide__in { height: auto; flex: 1; align-items: flex-start; justify-content: flex-start; padding: 1.5rem var(--gutter) 3rem; }
+  .slide__copy { max-width: 36rem; }
+  .slide--park .slide__title { font-size: clamp(2rem, 0.8rem + 5.5cqi, 3.4rem); }
+  .slider__btn { top: 21.4vw; }
+}
+@media (max-width: 40rem) {
+  .slide .slide__media { aspect-ratio: 16 / 10; }
+}
 
 /* ------------------------------------------------------- busca de salas */
 .search { position: relative; z-index: 5; }
