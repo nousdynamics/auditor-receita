@@ -1,0 +1,31 @@
+{
+  "name": "auditorios-recife",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Site do Auditórios Recife — HTML, CSS e TypeScript estático servido por Cloudflare Workers.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "import:wp": "tsx scripts/import-wp.ts",
+    "media": "tsx scripts/media.ts",
+    "build": "tsx scripts/build.ts",
+    "dev": "npm run build && wrangler dev",
+    "preview": "npm run build && wrangler dev --remote",
+    "typecheck": "tsc -p tsconfig.json && tsc -p src/client && tsc -p src/worker",
+    "check": "npm run typecheck && npm run build && tsx scripts/check.ts",
+    "deploy": "npm run build && tsx scripts/deploy.ts"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261207.1",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.172.0"
+  }
+}

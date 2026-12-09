@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "auditorios-recife",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    // a API passa pelo Worker; todo o resto é servido direto do edge como arquivo estático
+    "run_worker_first": ["/api/*"]
+  },
+  "observability": { "enabled": true },
+  // Domínio: descomente após apontar o DNS da zona para a Cloudflare
+  // "routes": [
+  //   { "pattern": "www.auditoriosrecife.com.br", "custom_domain": true },
+  //   { "pattern": "auditoriosrecife.com.br", "custom_domain": true }
+  // ],
+  "vars": {
+    "SITE_URL": "https://www.auditoriosrecife.com.br",
+    "LEAD_TO_EMAIL": "auditorio@auditoriosrecife.com.br",
+    "LEAD_FROM_EMAIL": "site@auditoriosrecife.com.br",
+    "WHATSAPP": "5581992231412"
+  }
+  // Segredos (wrangler secret put NOME): RESEND_API_KEY, LEAD_WEBHOOK_URL, TURNSTILE_SECRET_KEY
+}

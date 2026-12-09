@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "auditorios",
+    "name": "Auditórios",
+    "count": 2
+  },
+  {
+    "slug": "economia-eventos",
+    "name": "Economia em eventos",
+    "count": 1
+  },
+  {
+    "slug": "eventos",
+    "name": "Eventos",
+    "count": 28
+  },
+  {
+    "slug": "locacao-auditorio",
+    "name": "Locação Auditório",
+    "count": 32
+  },
+  {
+    "slug": "localizacao-auditorio",
+    "name": "Localização Auditório",
+    "count": 27
+  },
+  {
+    "slug": "recife",
+    "name": "Recife",
+    "count": 34
+  },
+  {
+    "slug": "sala-de-reuniao",
+    "name": "Sala de Reunião",
+    "count": 16
+  },
+  {
+    "slug": "sala-de-treinamentos",
+    "name": "Sala de Treinamentos",
+    "count": 3
+  }
+]

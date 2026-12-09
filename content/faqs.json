@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "ha-espaco-para-coffee-break-no-auditorios-em-recife",
+    "question": "Há espaço para coffee break no Auditórios em Recife?",
+    "answerHtml": "<p>O Auditórios Recife dispõe de espaço para coffee break sem custo adicional. A pausa do coffee break deverá ser agendado previamente com a equipe do Auditórios Recife. Consulte as condições de uso para o seu evento.</p>"
+  },
+  {
+    "slug": "o-auditorio-possui-equipamentos-audiovisuais",
+    "question": "O auditório possui equipamentos audiovisuais?",
+    "answerHtml": "<p>Todos auditórios são padronizados incluem projetor, caixa de som, internet, espaço p/ coffee break, lousa de vidro, poltrona, tela de projeção, área de convivência, copa, entre outros benefícios.</p>"
+  },
+  {
+    "slug": "voces-oferecem-salas-de-treinamento-em-recife",
+    "question": "Vocês oferecem salas de treinamento em Recife?",
+    "answerHtml": "<p>Sim. Disponibilizamos espaços para treinamentos, cursos e capacitações presenciais. Consulte as opções disponíveis para sua atividade.</p>"
+  },
+  {
+    "slug": "onde-fica-o-auditorios-recife",
+    "question": "Onde fica o Auditórios Recife?",
+    "answerHtml": "<p>Estamos na Rua Buenos Aires, 80, no bairro do Espinheiro, em Recife, Pernambuco, uma localização para quem procura aluguel de Auditórios em Recife.</p>"
+  },
+  {
+    "slug": "quais-os-equipamento-disponiveis-na-locacao",
+    "question": "Quais os equipamento disponíveis na locação?",
+    "answerHtml": "<p>Todas as nossas salas de treinamentos já disponibilizam na locação:  datashow, caixa de som, internet, água mineral, espaço para coffee break, sala climatizadas, lousa de vidro ou quadro branco.  Dependo da sala locada, poderá haver mais itens disponíveis na locação.</p>"
+  },
+  {
+    "slug": "posso-levar-o-meu-coffee-break",
+    "question": "Posso levar o meu coffee break ?",
+    "answerHtml": "<p>Sim !  O cliente tem total liberdade de trazer o próprio coffee break ou contratar qualquer empresa para prestar esses serviços.</p>\n<p>Só lembrando que apenas disponibilizamos os descartáveis para os serviços oferecidos pelo Auditórios Recife. Por exemplo: Café e Água. Cabe ao cliente providenciar os descartáveis do serviço de coffee break.</p>"
+  },
+  {
+    "slug": "caso-haja-cancelamento-ou-alteracao-de-data-sera-aplicado-a-multa",
+    "question": "Caso haja cancelamento ou alteração de data, será aplicado a multa?",
+    "answerHtml": "<p>Sim! Será aplicado a multa de 30% do valor total da locação. Essa multa é devido ao fato de termos bloqueado a sala impedindo de alugar o auditório nas datas solicitadas.  Esse procedimento é aplicado também para alteração de datas.</p>"
+  },
+  {
+    "slug": "quais-as-formas-de-pagamento",
+    "question": "Quais as formas de pagamento ?",
+    "answerHtml": "<p>O pagamento poderá ser realizado através de boletos ou cartão de crédito.</p>\n<p>No formato de boleto, serão enviados dois boletos,  a primeira parcela para reservar a sala com o valor de 50% da locação e os outros 50% restantes com 08 (oito) dias de antecedência do início do evento.</p>\n<p>Porém, todas as parcelas deverão estar quitadas antes do início do evento.</p>\n<p>No formato de cartão de crédito, a locação poderá ser parcelada em até 03x sem juros. Porém será adicionado a taxa de 5,5% no valor total da locação.</p>"
+  },
+  {
+    "slug": "como-faco-para-reservar-o-auditorio",
+    "question": "Como faço para reservar o auditório?",
+    "answerHtml": "<p>Para realizar a reserva do auditório, será necessário que envie os seguintes dados:</p>\n<p><strong>PESSOA JURÍDICA</strong> – Razão Social , CNPJ, Endereço com CEP e Dados do Responsável (Nome Completo, CPF, Profissão, Estado Civil e Endereço com CEP)<br>\n<strong>PESSOA FÍSICA</strong> – Nome Completo, Profissão , Estado Civil, CPF e Endereço com CEP</p>\n<p>As informações deverão ser enviadas para o e-mail: <a href=\"mailto:auditorio@auditoriosrecife.com.br\">auditorio@auditoriosrecife.com.br</a></p>\n<p>Após o recebimento das informações, o Auditórios Recife estará enviado o contrato digitalizado no prazo de 01 dia para o e-mail do responsável.</p>"
+  }
+]

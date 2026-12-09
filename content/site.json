@@ -1,0 +1,67 @@
+{
+  "name": "Auditórios Recife",
+  "legalNote": "Empresa do grupo Oportuniti",
+  "url": "https://www.auditoriosrecife.com.br",
+  "locale": "pt_BR",
+  "description": "Locação de auditórios, salas de treinamento e salas de reunião no Espinheiro, em Recife-PE. Espaços de 5 a 85 pessoas com projetor, som, internet, café e água inclusos.",
+  "foundedBy": "João Fernandes",
+  "phones": {
+    "landline": { "display": "(81) 3221-2867", "tel": "+558132212867" },
+    "mobile": { "display": "(81) 99223-1412", "tel": "+5581992231412" }
+  },
+  "whatsapp": "5581992231412",
+  "whatsappMessage": "Olá! Vim pelo site e gostaria de um orçamento para locação de auditório/sala.",
+  "email": "auditorio@auditoriosrecife.com.br",
+  "address": {
+    "street": "Rua Buenos Aires, 80",
+    "district": "Espinheiro",
+    "city": "Recife",
+    "state": "PE",
+    "postalCode": "52020-180",
+    "country": "BR",
+    "reference": "A poucos metros da Av. Agamenon Magalhães"
+  },
+  "geo": { "lat": -8.0480986, "lng": -34.8940889 },
+  "social": {
+    "instagram": "https://www.instagram.com/auditoriosrecife",
+    "facebook": "https://www.facebook.com/AuditoriosRecife"
+  },
+  "parkingSpots": 35,
+  "responseTime": "até 1 hora",
+  "payment": ["Boleto", "Cartão de crédito", "Pix"],
+  "included": [
+    { "icon": "projector", "label": "Projetor (datashow) e tela de projeção" },
+    { "icon": "speaker", "label": "Caixa de som" },
+    { "icon": "wifi", "label": "Internet Wi-Fi" },
+    { "icon": "board", "label": "Lousa de vidro ou quadro branco" },
+    { "icon": "snow", "label": "Ambiente climatizado" },
+    { "icon": "coffee", "label": "Espaço para coffee break, sem taxa" },
+    { "icon": "cup", "label": "Café e água mineral como cortesia" },
+    { "icon": "kitchen", "label": "Copa como ponto de apoio" },
+    { "icon": "access", "label": "Banheiro com acessibilidade" },
+    { "icon": "shield", "label": "Sistema de segurança" }
+  ],
+  "video": {
+    "src": "2019/10/depoimento-danilo-marata.mp4",
+    "title": "Depoimento de Danilo, da Maratá",
+    "description": "Danilo, da Maratá — empresa que há mais de vinte anos está entre as cinco melhores do ranking nacional das 100 maiores indústrias de café associadas à ABIC — conta como foi realizar o treinamento no Auditórios Recife."
+  },
+  "reviews": [
+    { "author": "Rogério Henrique Gonçalves", "rating": 5, "text": "Local super aconchegante, ideal para quem quer realizar reuniões, auditórios completos e bem sofisticados, ambiente super limpo e agradável, atendimento desde recepção e operacional nota 10, aparelhos eletrônicos novos. Tudo super moderno, top, estão de parabéns, boa localização, vagas de garagens na frente, atende a cadeirantes PCD, muito bom." },
+    { "author": "Julia Sales", "rating": 5, "text": "Lugar bem localizado, com salas bem distribuídas e confortáveis para o visitante. Funcionários receptivos e atenciosos. Super recomendo o local para treinamentos e reuniões!!" },
+    { "author": "Natson Ferreira", "rating": 5, "text": "Local de fácil acesso com várias salas climatizadas, banheiros e funcionários atenciosos e preocupado com bem estar dos seus clientes, tem um pequeno estacionamento. Local perfeito para realizar eventos." },
+    { "author": "Dayvison Santos", "rating": 5, "text": "Lugar excelente para reuniões, eventos com auditório organizado e ótima infra estrutura, além da ótima localização." },
+    { "author": "Tiago Claudino", "rating": 5, "text": "Ótimo espaço, amplo e confortável, bem localizado, e o atendimento é excelente." },
+    { "author": "Augusto Salomão", "rating": 5, "text": "Um ambiente de trabalho cooperativo bem estruturado, limpo e moderno. Top." },
+    { "author": "Hilda Maria Lima Silva", "rating": 4, "text": "Boa localização, restaurantes próximo, ambiente agradável e com bom espaço." },
+    { "author": "Angélica Muniz", "rating": 5, "text": "Bom atendimento, boa estrutura, gostei bastante." },
+    { "author": "Edilberto Silva", "rating": 4, "text": "Um lugar excelente pra fazer reuniões ou algo do tipo." },
+    { "author": "Maria Candida Nascimento", "rating": 5, "text": "Excelente espaço e atendimento." }
+  ],
+  "bookingSteps": [
+    { "title": "Peça o orçamento", "text": "Informe data, horário e quantidade de pessoas pelo formulário ou WhatsApp." },
+    { "title": "Receba a proposta", "text": "A equipe responde em até 1 hora com a sala indicada e os valores." },
+    { "title": "Envie os dados e reserve", "text": "Pessoa jurídica: razão social, CNPJ, endereço e dados do responsável. Pessoa física: nome, profissão, estado civil, CPF e endereço. A reserva é confirmada com 50% do valor." },
+    { "title": "Realize o evento", "text": "Os outros 50% vencem 8 dias antes do evento. No dia, a sala está pronta com equipamentos testados." }
+  ]
+}

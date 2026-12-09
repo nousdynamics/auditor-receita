@@ -1,0 +1,2180 @@
+{
+ "2018/05/Allis.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/allis",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/04/logo-auditoriosrecife-1.png": {
+  "type": "image",
+  "w": 129,
+  "h": 82,
+  "widths": [
+   129
+  ],
+  "base": "/media/2018/04/logo-auditoriosrecife-1",
+  "alpha": true,
+  "color": "#080808"
+ },
+ "2018/05/Auditorio-30-pessoas-foto-2-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/05/auditorio-30-pessoas-foto-2-scaled",
+  "alpha": false,
+  "color": "#181818",
+  "og": "/media/og/2018-05-auditorio-30-pessoas-foto-2-scaled.jpg"
+ },
+ "2018/05/Crefisa.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/crefisa",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/Danone.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/danone",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/Ebba.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/ebba",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/Auditorio-35-pessoas-foto-1-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/05/auditorio-35-pessoas-foto-1-scaled",
+  "alpha": false,
+  "color": "#c87818",
+  "og": "/media/og/2018-05-auditorio-35-pessoas-foto-1-scaled.jpg"
+ },
+ "2018/05/Auditorio-em-Recife-para-85-pessoas-scaled.jpeg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/05/auditorio-em-recife-para-85-pessoas-scaled",
+  "alpha": false,
+  "color": "#181818",
+  "og": "/media/og/2018-05-auditorio-em-recife-para-85-pessoas-scaled.jpg"
+ },
+ "2018/05/IMG_5729-scaled.jpeg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/05/img_5729-scaled",
+  "alpha": false,
+  "color": "#181818",
+  "og": "/media/og/2018-05-img_5729-scaled.jpg"
+ },
+ "2018/05/IMG_6461-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/05/img_6461-scaled",
+  "alpha": false,
+  "color": "#182848",
+  "og": "/media/og/2018-05-img_6461-scaled.jpg"
+ },
+ "2018/05/IMG_7203-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/05/img_7203-scaled",
+  "alpha": false,
+  "color": "#080828",
+  "og": "/media/og/2018-05-img_7203-scaled.jpg"
+ },
+ "2018/05/IMG_7213-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/05/img_7213-scaled",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2018-05-img_7213-scaled.jpg"
+ },
+ "2018/05/Marisa.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/marisa",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/IMG_7222-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/05/img_7222-scaled",
+  "alpha": false,
+  "color": "#a8a8a8",
+  "og": "/media/og/2018-05-img_7222-scaled.jpg"
+ },
+ "2018/05/IMG_7224-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/05/img_7224-scaled",
+  "alpha": false,
+  "color": "#585858",
+  "og": "/media/og/2018-05-img_7224-scaled.jpg"
+ },
+ "2018/05/Mary-Kay.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/mary-kay",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/Pandora.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/pandora",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/Rihappy.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/rihappy",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/Sala-reuniao-5pessoas.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2018/05/sala-reuniao-5pessoas",
+  "alpha": false,
+  "color": "#2848a8",
+  "og": "/media/og/2018-05-sala-reuniao-5pessoas.jpg"
+ },
+ "2018/05/Sala-reuniao-5pessoas_2.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2018/05/sala-reuniao-5pessoas_2",
+  "alpha": false,
+  "color": "#d8c8a8",
+  "og": "/media/og/2018-05-sala-reuniao-5pessoas_2.jpg"
+ },
+ "2018/05/Sebrae_PE.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/sebrae_pe",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/Tembici.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/tembici",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/Sala-reuniao-5pessoas_3.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2018/05/sala-reuniao-5pessoas_3",
+  "alpha": false,
+  "color": "#d8b888",
+  "og": "/media/og/2018-05-sala-reuniao-5pessoas_3.jpg"
+ },
+ "2018/05/Uber.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/uber",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/brf.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/brf",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/logo-samsung.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2018/05/logo-samsung",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/05/auditorio-50pessoas_3-1.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2018/05/auditorio-50pessoas_3-1",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2018-05-auditorio-50pessoas_3-1.jpg"
+ },
+ "2018/05/auditorio-50pessoas_1-1.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2018/05/auditorio-50pessoas_1-1",
+  "alpha": false,
+  "color": "#181818",
+  "og": "/media/og/2018-05-auditorio-50pessoas_1-1.jpg"
+ },
+ "2018/06/networking-evento.png": {
+  "type": "image",
+  "w": 1000,
+  "h": 706,
+  "widths": [
+   480,
+   800,
+   1000
+  ],
+  "base": "/media/2018/06/networking-evento",
+  "alpha": false,
+  "color": "#181808",
+  "og": "/media/og/2018-06-networking-evento.jpg"
+ },
+ "2018/07/economize-na-locacao-auditorio.png": {
+  "type": "image",
+  "w": 1000,
+  "h": 706,
+  "widths": [
+   480,
+   800,
+   1000
+  ],
+  "base": "/media/2018/07/economize-na-locacao-auditorio",
+  "alpha": false,
+  "color": "#d8d8d8",
+  "og": "/media/og/2018-07-economize-na-locacao-auditorio.jpg"
+ },
+ "2018/06/Banner_proposta_Recife_Antigo_auditoriosrecife.jpg": {
+  "type": "image",
+  "w": 1880,
+  "h": 1011,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1880
+  ],
+  "base": "/media/2018/06/banner_proposta_recife_antigo_auditoriosrecife",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2018-06-banner_proposta_recife_antigo_auditoriosrecife.jpg"
+ },
+ "2018/07/localizacao-diferenciada.png": {
+  "type": "image",
+  "w": 850,
+  "h": 570,
+  "widths": [
+   480,
+   800,
+   850
+  ],
+  "base": "/media/2018/07/localizacao-diferenciada",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2018-07-localizacao-diferenciada.jpg"
+ },
+ "2018/08/Auditorio-para-24-pessoas-com-mesas_2.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2018/08/auditorio-para-24-pessoas-com-mesas_2",
+  "alpha": false,
+  "color": "#181818",
+  "og": "/media/og/2018-08-auditorio-para-24-pessoas-com-mesas_2.jpg"
+ },
+ "2018/08/Area-de-coffee-break-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/08/area-de-coffee-break-scaled",
+  "alpha": false,
+  "color": "#182848",
+  "og": "/media/og/2018-08-area-de-coffee-break-scaled.jpg"
+ },
+ "2018/08/Area-de-coffee-break_2-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/08/area-de-coffee-break_2-scaled",
+  "alpha": false,
+  "color": "#d8d8d8",
+  "og": "/media/og/2018-08-area-de-coffee-break_2-scaled.jpg"
+ },
+ "2018/08/Copa.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2018/08/copa",
+  "alpha": false,
+  "color": "#585858",
+  "og": "/media/og/2018-08-copa.jpg"
+ },
+ "2018/08/Sala-bancadas-24pessoas.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2018/08/sala-bancadas-24pessoas",
+  "alpha": false,
+  "color": "#c8c8c8",
+  "og": "/media/og/2018-08-sala-bancadas-24pessoas.jpg"
+ },
+ "2019/01/Area-convivencialateral.jpg": {
+  "type": "image",
+  "w": 800,
+  "h": 600,
+  "widths": [
+   480,
+   800
+  ],
+  "base": "/media/2019/01/area-convivencialateral",
+  "alpha": false,
+  "color": "#b8b8a8",
+  "og": "/media/og/2019-01-area-convivencialateral.jpg"
+ },
+ "2018/08/Sala-bancadas-24pessoas_3.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2018/08/sala-bancadas-24pessoas_3",
+  "alpha": false,
+  "color": "#484858",
+  "og": "/media/og/2018-08-sala-bancadas-24pessoas_3.jpg"
+ },
+ "2018/08/Sala-bancadas-24pessoas_4.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2018/08/sala-bancadas-24pessoas_4",
+  "alpha": false,
+  "color": "#181818",
+  "og": "/media/og/2018-08-sala-bancadas-24pessoas_4.jpg"
+ },
+ "2019/01/Auditorio-16-pessoas_1-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2019/01/auditorio-16-pessoas_1-scaled",
+  "alpha": false,
+  "color": "#a8a8a8",
+  "og": "/media/og/2019-01-auditorio-16-pessoas_1-scaled.jpg"
+ },
+ "2019/01/Area-de-coffee-break_2-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2019/01/area-de-coffee-break_2-scaled",
+  "alpha": false,
+  "color": "#d8d8d8",
+  "og": "/media/og/2019-01-area-de-coffee-break_2-scaled.jpg"
+ },
+ "2019/01/Area-de-convivencia-Lateral.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2019/01/area-de-convivencia-lateral",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2019-01-area-de-convivencia-lateral.jpg"
+ },
+ "2019/01/Fachada-Auditorios-Recife-1.jpg": {
+  "type": "image",
+  "w": 800,
+  "h": 600,
+  "widths": [
+   480,
+   800
+  ],
+  "base": "/media/2019/01/fachada-auditorios-recife-1",
+  "alpha": false,
+  "color": "#080828",
+  "og": "/media/og/2019-01-fachada-auditorios-recife-1.jpg"
+ },
+ "2019/01/Auditorio-16-pessoas_2-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2019/01/auditorio-16-pessoas_2-scaled",
+  "alpha": false,
+  "color": "#787878",
+  "og": "/media/og/2019-01-auditorio-16-pessoas_2-scaled.jpg"
+ },
+ "2019/01/Recepcao-auditorios-recife-1.jpg": {
+  "type": "image",
+  "w": 800,
+  "h": 600,
+  "widths": [
+   480,
+   800
+  ],
+  "base": "/media/2019/01/recepcao-auditorios-recife-1",
+  "alpha": false,
+  "color": "#183868",
+  "og": "/media/og/2019-01-recepcao-auditorios-recife-1.jpg"
+ },
+ "2019/01/dicas-para-falar-bem-em-publico2-BLOG.png": {
+  "type": "image",
+  "w": 850,
+  "h": 570,
+  "widths": [
+   480,
+   800,
+   850
+  ],
+  "base": "/media/2019/01/dicas-para-falar-bem-em-publico2-blog",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2019-01-dicas-para-falar-bem-em-publico2-blog.jpg"
+ },
+ "2019/01/dicas-para-transformar-seus-slides-BLOG.png": {
+  "type": "image",
+  "w": 850,
+  "h": 570,
+  "widths": [
+   480,
+   800,
+   850
+  ],
+  "base": "/media/2019/01/dicas-para-transformar-seus-slides-blog",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2019-01-dicas-para-transformar-seus-slides-blog.jpg"
+ },
+ "2019/01/Estacionamento-35-carros-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2019/01/estacionamento-35-carros-scaled",
+  "alpha": false,
+  "color": "#b8b8b8",
+  "og": "/media/og/2019-01-estacionamento-35-carros-scaled.jpg"
+ },
+ "2019/01/Recepcao-auditorios-Recife-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2019/01/recepcao-auditorios-recife-scaled",
+  "alpha": false,
+  "color": "#986828",
+  "og": "/media/og/2019-01-recepcao-auditorios-recife-scaled.jpg"
+ },
+ "2019/01/women-entrepreneurs-charleston-accelerator.jpg": {
+  "type": "image",
+  "w": 1500,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1500
+  ],
+  "base": "/media/2019/01/women-entrepreneurs-charleston-accelerator",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2019-01-women-entrepreneurs-charleston-accelerator.jpg"
+ },
+ "2019/03/Untitled-1.jpg": {
+  "type": "image",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   800,
+   1200,
+   1280
+  ],
+  "base": "/media/2019/03/untitled-1",
+  "alpha": false,
+  "color": "#d8d8d8",
+  "og": "/media/og/2019-03-untitled-1.jpg"
+ },
+ "2019/03/Untitled-2.jpg": {
+  "type": "image",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   800,
+   1200,
+   1280
+  ],
+  "base": "/media/2019/03/untitled-2",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2019-03-untitled-2.jpg"
+ },
+ "2019/03/Untitled-3.jpg": {
+  "type": "image",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   800,
+   1200,
+   1280
+  ],
+  "base": "/media/2019/03/untitled-3",
+  "alpha": false,
+  "color": "#e8e8d8",
+  "og": "/media/og/2019-03-untitled-3.jpg"
+ },
+ "2019/10/depoimento-danilo-marata.mp4": {
+  "type": "video",
+  "w": 720,
+  "h": 1280,
+  "widths": [],
+  "alpha": false,
+  "color": "#1b244f",
+  "base": "/media/2019/10/depoimento-danilo-marata",
+  "poster": "2019/10/depoimento-danilo-marata-poster.jpg",
+  "sources": [
+   {
+    "src": "/media/2019/10/depoimento-danilo-marata.webm",
+    "type": "video/webm"
+   },
+   {
+    "src": "/media/2019/10/depoimento-danilo-marata.mp4",
+    "type": "video/mp4"
+   }
+  ]
+ },
+ "2019/03/Untitled-4.jpg": {
+  "type": "image",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   800,
+   1200,
+   1280
+  ],
+  "base": "/media/2019/03/untitled-4",
+  "alpha": false,
+  "color": "#f8e8e8",
+  "og": "/media/og/2019-03-untitled-4.jpg"
+ },
+ "2019/10/depoimento-danilo-marata-poster.jpg": {
+  "type": "image",
+  "w": 720,
+  "h": 1280,
+  "widths": [
+   480,
+   720
+  ],
+  "base": "/media/2019/10/depoimento-danilo-marata-poster",
+  "alpha": false,
+  "color": "#183858",
+  "og": "/media/og/2019-10-depoimento-danilo-marata-poster.jpg"
+ },
+ "2019/10/empreendedor-individual.jpg": {
+  "type": "image",
+  "w": 957,
+  "h": 580,
+  "widths": [
+   480,
+   800,
+   957
+  ],
+  "base": "/media/2019/10/empreendedor-individual",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2019-10-empreendedor-individual.jpg"
+ },
+ "2019/04/300924-P7HJ61-281.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2019/04/300924-p7hj61-281",
+  "alpha": false,
+  "color": "#383838",
+  "og": "/media/og/2019-04-300924-p7hj61-281.jpg"
+ },
+ "2019/12/IMG_6135-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2019/12/img_6135-scaled",
+  "alpha": false,
+  "color": "#989888",
+  "og": "/media/og/2019-12-img_6135-scaled.jpg"
+ },
+ "2019/12/IMG_6139-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2019/12/img_6139-scaled",
+  "alpha": false,
+  "color": "#a89888",
+  "og": "/media/og/2019-12-img_6139-scaled.jpg"
+ },
+ "2020/01/10-passos.jpg": {
+  "type": "image",
+  "w": 1200,
+  "h": 817,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "base": "/media/2020/01/10-passos",
+  "alpha": false,
+  "color": "#f8f8e8",
+  "og": "/media/og/2020-01-10-passos.jpg"
+ },
+ "2019/12/IMG_7224-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2019/12/img_7224-scaled",
+  "alpha": false,
+  "color": "#585858",
+  "og": "/media/og/2019-12-img_7224-scaled.jpg"
+ },
+ "2019/12/Man-smiling-with-suit-sitting-at-table-with-colleagues-behind-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2019/12/man-smiling-with-suit-sitting-at-table-with-colleagues-behind-scaled",
+  "alpha": false,
+  "color": "#b8c8d8",
+  "og": "/media/og/2019-12-man-smiling-with-suit-sitting-at-table-with-colleagues-behind-scaled.jpg"
+ },
+ "2020/01/Empatia-iStock.jpg": {
+  "type": "image",
+  "w": 1280,
+  "h": 848,
+  "widths": [
+   480,
+   800,
+   1200,
+   1280
+  ],
+  "base": "/media/2020/01/empatia-istock",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2020-01-empatia-istock.jpg"
+ },
+ "2020/05/google.png": {
+  "type": "image",
+  "w": 154,
+  "h": 65,
+  "widths": [
+   154
+  ],
+  "base": "/media/2020/05/google",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2020/05/logo-dell.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2020/05/logo-dell",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2020/01/272164-qual-a-diferenca-entre-treinamento-e-desenvolvimento-de-pessoas-saiba-aqui.jpg": {
+  "type": "image",
+  "w": 2121,
+  "h": 1414,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2121
+  ],
+  "base": "/media/2020/01/272164-qual-a-diferenca-entre-treinamento-e-desenvolvimento-de-pessoas-saiba-aqui",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2020-01-272164-qual-a-diferenca-entre-treinamento-e-desenvolvimento-de-pessoas-saiba-aqui.jpg"
+ },
+ "2020/06/blog-2.jpg": {
+  "type": "image",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   800,
+   1000
+  ],
+  "base": "/media/2020/06/blog-2",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2020-06-blog-2.jpg"
+ },
+ "2020/06/blog-1.jpg": {
+  "type": "image",
+  "w": 1920,
+  "h": 1080,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1920
+  ],
+  "base": "/media/2020/06/blog-1",
+  "alpha": false,
+  "color": "#e8e8f8",
+  "og": "/media/og/2020-06-blog-1.jpg"
+ },
+ "2020/06/blog-4.jpg": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2020/06/blog-4",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2020-06-blog-4.jpg"
+ },
+ "2020/07/1-Auditórios-80-pessoas.jpg": {
+  "type": "image",
+  "w": 800,
+  "h": 540,
+  "widths": [
+   480,
+   800
+  ],
+  "base": "/media/2020/07/1-auditorios-80-pessoas",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2020-07-1-auditorios-80-pessoas.jpg"
+ },
+ "2020/03/642666-POMBBF-785-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1602,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2020/03/642666-pombbf-785-scaled",
+  "alpha": false,
+  "color": "#c8c8c8",
+  "og": "/media/og/2020-03-642666-pombbf-785-scaled.jpg"
+ },
+ "2020/07/2-Auditório-2-com-Mesas.jpg": {
+  "type": "image",
+  "w": 800,
+  "h": 540,
+  "widths": [
+   480,
+   800
+  ],
+  "base": "/media/2020/07/2-auditorio-2-com-mesas",
+  "alpha": false,
+  "color": "#b8b8b8",
+  "og": "/media/og/2020-07-2-auditorio-2-com-mesas.jpg"
+ },
+ "2020/07/2-Auditório-35-pessoas.jpg": {
+  "type": "image",
+  "w": 800,
+  "h": 540,
+  "widths": [
+   480,
+   800
+  ],
+  "base": "/media/2020/07/2-auditorio-35-pessoas",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2020-07-2-auditorio-35-pessoas.jpg"
+ },
+ "2020/07/3-Recepção_2.jpg": {
+  "type": "image",
+  "w": 800,
+  "h": 540,
+  "widths": [
+   480,
+   800
+  ],
+  "base": "/media/2020/07/3-recepcao_2",
+  "alpha": false,
+  "color": "#c8c8c8",
+  "og": "/media/og/2020-07-3-recepcao_2.jpg"
+ },
+ "2020/07/5-Área-convivência.jpg": {
+  "type": "image",
+  "w": 800,
+  "h": 540,
+  "widths": [
+   480,
+   800
+  ],
+  "base": "/media/2020/07/5-area-convivencia",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2020-07-5-area-convivencia.jpg"
+ },
+ "2020/07/7-Copa.jpg": {
+  "type": "image",
+  "w": 800,
+  "h": 540,
+  "widths": [
+   480,
+   800
+  ],
+  "base": "/media/2020/07/7-copa",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2020-07-7-copa.jpg"
+ },
+ "2020/07/Imagem-site-6-motivos-para-alugar-salas-treinamentos-auditórios-recife.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2020/07/imagem-site-6-motivos-para-alugar-salas-treinamentos-auditorios-recife",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2020-07-imagem-site-6-motivos-para-alugar-salas-treinamentos-auditorios-recife.jpg"
+ },
+ "2020/07/Banner-Um-espaco-inspirador2.png": {
+  "type": "image",
+  "w": 1349,
+  "h": 575,
+  "widths": [
+   480,
+   800,
+   1200,
+   1349
+  ],
+  "base": "/media/2020/07/banner-um-espaco-inspirador2",
+  "alpha": false,
+  "color": "#081848",
+  "og": "/media/og/2020-07-banner-um-espaco-inspirador2.jpg"
+ },
+ "2020/06/blog-3-scaled.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2020/06/blog-3-scaled",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2020-06-blog-3-scaled.jpg"
+ },
+ "2020/07/Site-Conheça-o-Auditórios-Recife.jpg": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2020/07/site-conheca-o-auditorios-recife",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2020-07-site-conheca-o-auditorios-recife.jpg"
+ },
+ "2020/08/Reuniao-em-Locais-Publicos.jpg": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2020/08/reuniao-em-locais-publicos",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2020-08-reuniao-em-locais-publicos.jpg"
+ },
+ "2021/03/7-dicas-para-melhorar-sua-oratoria.jpg": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2021/03/7-dicas-para-melhorar-sua-oratoria",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2021-03-7-dicas-para-melhorar-sua-oratoria.jpg"
+ },
+ "2023/10/Banner-5-Dicas-para-prender-a-atencao-do-publico.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2023/10/banner-5-dicas-para-prender-a-atencao-do-publico",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2023-10-banner-5-dicas-para-prender-a-atencao-do-publico.jpg"
+ },
+ "2023/04/sala-reuniao-08pessoas_2.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2023/04/sala-reuniao-08pessoas_2",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2023-04-sala-reuniao-08pessoas_2.jpg"
+ },
+ "2023/04/sala-reuniao-08pessoas.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2023/04/sala-reuniao-08pessoas",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2023-04-sala-reuniao-08pessoas.jpg"
+ },
+ "2023/10/Banner-5-Dicas-para-ter-uma-boa-apresentacao-1.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2023/10/banner-5-dicas-para-ter-uma-boa-apresentacao-1",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2023-10-banner-5-dicas-para-ter-uma-boa-apresentacao-1.jpg"
+ },
+ "2023/10/Banner-5-Dicas-para-ter-uma-boa-apresentacao.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2023/10/banner-5-dicas-para-ter-uma-boa-apresentacao",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2023-10-banner-5-dicas-para-ter-uma-boa-apresentacao.jpg"
+ },
+ "2023/11/Banner-5-dicas-do-que-nao-fazer-na-producao-do-seu-evento.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2023/11/banner-5-dicas-do-que-nao-fazer-na-producao-do-seu-evento",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2023-11-banner-5-dicas-do-que-nao-fazer-na-producao-do-seu-evento.jpg"
+ },
+ "2023/11/Banner-Restaurantes-proximos-ao-auditorios-recife.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2023/11/banner-restaurantes-proximos-ao-auditorios-recife",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2023-11-banner-restaurantes-proximos-ao-auditorios-recife.jpg"
+ },
+ "2023/12/Banner-4-Pilares-principais-da-organizacao-de-um-evento.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2023/12/banner-4-pilares-principais-da-organizacao-de-um-evento",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2023-12-banner-4-pilares-principais-da-organizacao-de-um-evento.jpg"
+ },
+ "2023/12/Banner-4-dicas-ao-alugar-equipamentos-para-eventos.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2023/12/banner-4-dicas-ao-alugar-equipamentos-para-eventos",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2023-12-banner-4-dicas-ao-alugar-equipamentos-para-eventos.jpg"
+ },
+ "2023/12/Banner-5-dicas-para-acertar-na-escolha-do-local-de-evento.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2023/12/banner-5-dicas-para-acertar-na-escolha-do-local-de-evento",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2023-12-banner-5-dicas-para-acertar-na-escolha-do-local-de-evento.jpg"
+ },
+ "2024/03/Banner-A-localizacao-desempenha-um-papel-fundamental-na-hora-de-realizar-um-evento.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2024/03/banner-a-localizacao-desempenha-um-papel-fundamental-na-hora-de-realizar-um-evento",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2024-03-banner-a-localizacao-desempenha-um-papel-fundamental-na-hora-de-realizar-um-evento.jpg"
+ },
+ "2024/09/5-Motivos-para-Realizar-o-seu-Evento-no-Auditorios-Recife.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2024/09/5-motivos-para-realizar-o-seu-evento-no-auditorios-recife",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2024-09-5-motivos-para-realizar-o-seu-evento-no-auditorios-recife.jpg"
+ },
+ "2024/09/BANNER1-1.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2024/09/banner1-1",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2024-09-banner1-1.jpg"
+ },
+ "2024/10/logo-benq.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2024/10/logo-benq",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2024/10/logo-burger-king.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2024/10/logo-burger-king",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2024/10/logo-marata.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2024/10/logo-marata",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2024/10/logo-philips.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2024/10/logo-philips",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2024/10/logo-sicredi.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2024/10/logo-sicredi",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2024/10/Voce-ja-conhece-o-Auditorios-Recife.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2024/10/voce-ja-conhece-o-auditorios-recife",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2024-10-voce-ja-conhece-o-auditorios-recife.jpg"
+ },
+ "2024/10/logo-tenda.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2024/10/logo-tenda",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2024/10/logo-votorantim.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2024/10/logo-votorantim",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2024/10/banner-por-que-realizar-o-seu-evento-no-auditorios-recife.jpg": {
+  "type": "image",
+  "w": 1349,
+  "h": 575,
+  "widths": [
+   480,
+   800,
+   1200,
+   1349
+  ],
+  "base": "/media/2024/10/banner-por-que-realizar-o-seu-evento-no-auditorios-recife",
+  "alpha": false,
+  "color": "#082858",
+  "og": "/media/og/2024-10-banner-por-que-realizar-o-seu-evento-no-auditorios-recife.jpg"
+ },
+ "2024/10/por-que-realizar-o-seu-evento-no-auditorios-recife.jpg": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2024/10/por-que-realizar-o-seu-evento-no-auditorios-recife",
+  "alpha": false,
+  "color": "#082848",
+  "og": "/media/og/2024-10-por-que-realizar-o-seu-evento-no-auditorios-recife.jpg"
+ },
+ "2024/11/Auditorios-Recife-Um-Atendimento-de-Excelencia-que-Faz-a-Diferenca-nos-Seus-Eventos-1.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2024/11/auditorios-recife-um-atendimento-de-excelencia-que-faz-a-diferenca-nos-seus-eventos-1",
+  "alpha": false,
+  "color": "#083868",
+  "og": "/media/og/2024-11-auditorios-recife-um-atendimento-de-excelencia-que-faz-a-diferenca-nos-seus-eventos-1.jpg"
+ },
+ "2024/11/logo-americanas.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2024/11/logo-americanas",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2024/11/logo-bradesco-seguros.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2024/11/logo-bradesco-seguros",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2024/11/logo-nestle.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2024/11/logo-nestle",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2024/11/logo-plusvita.png": {
+  "type": "image",
+  "w": 154,
+  "h": 85,
+  "widths": [
+   154
+  ],
+  "base": "/media/2024/11/logo-plusvita",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2024/11/Auditorios-Recife-VS-Hoteis.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2024/11/auditorios-recife-vs-hoteis",
+  "alpha": false,
+  "color": "#082868",
+  "og": "/media/og/2024-11-auditorios-recife-vs-hoteis.jpg"
+ },
+ "2024/11/Itens-oferecidos-como-cortesia-no-Auditorios-Recife-2.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2024/11/itens-oferecidos-como-cortesia-no-auditorios-recife-2",
+  "alpha": false,
+  "color": "#081858",
+  "og": "/media/og/2024-11-itens-oferecidos-como-cortesia-no-auditorios-recife-2.jpg"
+ },
+ "2024/12/Como-o-Ambiente-dos-Auditorios-Recife-Potencia-a-Produtividade-das-Reunioes.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2024/12/como-o-ambiente-dos-auditorios-recife-potencia-a-produtividade-das-reunioes",
+  "alpha": false,
+  "color": "#082868",
+  "og": "/media/og/2024-12-como-o-ambiente-dos-auditorios-recife-potencia-a-produtividade-das-reunioes.jpg"
+ },
+ "2025/06/7-Beneficios-de-fazer-o-seu-evento-no-Auditorios-Recife.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2025/06/7-beneficios-de-fazer-o-seu-evento-no-auditorios-recife",
+  "alpha": false,
+  "color": "#082868",
+  "og": "/media/og/2025-06-7-beneficios-de-fazer-o-seu-evento-no-auditorios-recife.jpg"
+ },
+ "2025/06/Conheca-as-vantagens-de-alugar-uma-sala-de-reuniao-no-Auditorios-Recife.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2025/06/conheca-as-vantagens-de-alugar-uma-sala-de-reuniao-no-auditorios-recife",
+  "alpha": false,
+  "color": "#082868",
+  "og": "/media/og/2025-06-conheca-as-vantagens-de-alugar-uma-sala-de-reuniao-no-auditorios-recife.jpg"
+ },
+ "2025/01/Banner-Estacionamento-para-clientesok.jpg": {
+  "type": "image",
+  "w": 1349,
+  "h": 575,
+  "widths": [
+   480,
+   800,
+   1200,
+   1349
+  ],
+  "base": "/media/2025/01/banner-estacionamento-para-clientesok",
+  "alpha": false,
+  "color": "#082868",
+  "og": "/media/og/2025-01-banner-estacionamento-para-clientesok.jpg"
+ },
+ "2025/06/Por-que-o-ambiente-influencia-no-sucesso-de-uma-reuniao-corporativa-1.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2025/06/por-que-o-ambiente-influencia-no-sucesso-de-uma-reuniao-corporativa-1",
+  "alpha": false,
+  "color": "#082868",
+  "og": "/media/og/2025-06-por-que-o-ambiente-influencia-no-sucesso-de-uma-reuniao-corporativa-1.jpg"
+ },
+ "2025/06/Por-que-o-ambiente-influencia-no-sucesso-de-uma-reuniao-corporativa.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2025/06/por-que-o-ambiente-influencia-no-sucesso-de-uma-reuniao-corporativa",
+  "alpha": false,
+  "color": "#082868",
+  "og": "/media/og/2025-06-por-que-o-ambiente-influencia-no-sucesso-de-uma-reuniao-corporativa.jpg"
+ },
+ "2025/07/5-erros-que-voce-deve-evitar-ao-planejar-um-evento-empresarial.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2025/07/5-erros-que-voce-deve-evitar-ao-planejar-um-evento-empresarial",
+  "alpha": false,
+  "color": "#082868",
+  "og": "/media/og/2025-07-5-erros-que-voce-deve-evitar-ao-planejar-um-evento-empresarial.jpg"
+ },
+ "2025/09/Imagem-Blog-Economize-na-hora-de-escolher-o-lugar.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2025/09/imagem-blog-economize-na-hora-de-escolher-o-lugar",
+  "alpha": false,
+  "color": "#082858",
+  "og": "/media/og/2025-09-imagem-blog-economize-na-hora-de-escolher-o-lugar.jpg"
+ },
+ "2026/01/Capa-do-Blog-Grandes-resultados-comecam-em-uma-boa-sala-de-treinamento-1080x1320-1.jpg": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2026/01/capa-do-blog-grandes-resultados-comecam-em-uma-boa-sala-de-treinamento-1080x1320-1",
+  "alpha": false,
+  "color": "#081838",
+  "og": "/media/og/2026-01-capa-do-blog-grandes-resultados-comecam-em-uma-boa-sala-de-treinamento-1080x1320-1.jpg"
+ },
+ "2026/02/Capa-Blog-Treinamento-em-ambientes-improvisados.jpg": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2026/02/capa-blog-treinamento-em-ambientes-improvisados",
+  "alpha": false,
+  "color": "#082848",
+  "og": "/media/og/2026-02-capa-blog-treinamento-em-ambientes-improvisados.jpg"
+ },
+ "2026/03/Capa-do-Blog-Praticidade-de-encontrar-tudo-em-um-so-lugar-825x550-1.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2026/03/capa-do-blog-praticidade-de-encontrar-tudo-em-um-so-lugar-825x550-1",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2026-03-capa-do-blog-praticidade-de-encontrar-tudo-em-um-so-lugar-825x550-1.jpg"
+ },
+ "2026/02/Capa-do-Blog-Localizacao-privilegiada-para-o-seu-evento-1080x1320-1.jpg": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2026/02/capa-do-blog-localizacao-privilegiada-para-o-seu-evento-1080x1320-1",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2026-02-capa-do-blog-localizacao-privilegiada-para-o-seu-evento-1080x1320-1.jpg"
+ },
+ "2026/06/Auditorio-30-pessoas.jpeg": {
+  "type": "image",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   800,
+   1200,
+   1280
+  ],
+  "base": "/media/2026/06/auditorio-30-pessoas",
+  "alpha": false,
+  "color": "#d8d8c8",
+  "og": "/media/og/2026-06-auditorio-30-pessoas.jpg"
+ },
+ "2026/06/Auditorio-30-pessoas_2.jpeg": {
+  "type": "image",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   800,
+   1200,
+   1280
+  ],
+  "base": "/media/2026/06/auditorio-30-pessoas_2",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2026-06-auditorio-30-pessoas_2.jpg"
+ },
+ "2026/06/Auditorio-30-pessoas_2-1.jpeg": {
+  "type": "image",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   800,
+   1200,
+   1280
+  ],
+  "base": "/media/2026/06/auditorio-30-pessoas_2-1",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2026-06-auditorio-30-pessoas_2-1.jpg"
+ },
+ "2026/06/Auditorio-30-pessoas_3.jpeg": {
+  "type": "image",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   800,
+   1200,
+   1280
+  ],
+  "base": "/media/2026/06/auditorio-30-pessoas_3",
+  "alpha": false,
+  "color": "#d8d8c8",
+  "og": "/media/og/2026-06-auditorio-30-pessoas_3.jpg"
+ },
+ "2026/06/Auditorio-para-Treinamentos-Cursos-e-Eventos-Corporativos-em-Recife-825x550-1.png": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2026/06/auditorio-para-treinamentos-cursos-e-eventos-corporativos-em-recife-825x550-1",
+  "alpha": false,
+  "color": "#081848",
+  "og": "/media/og/2026-06-auditorio-para-treinamentos-cursos-e-eventos-corporativos-em-recife-825x550-1.jpg"
+ },
+ "2026/06/Sala-de-Reuniao-06-pessoas-em-Recife-2-1.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2026/06/sala-de-reuniao-06-pessoas-em-recife-2-1",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2026-06-sala-de-reuniao-06-pessoas-em-recife-2-1.jpg"
+ },
+ "2026/06/Sala-de-Reuniao-06-pessoas-em-Recife-2.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2026/06/sala-de-reuniao-06-pessoas-em-recife-2",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2026-06-sala-de-reuniao-06-pessoas-em-recife-2.jpg"
+ },
+ "2026/06/Sala-de-Reuniao-06-pessoas-em-Recife.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2026/06/sala-de-reuniao-06-pessoas-em-recife",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2026-06-sala-de-reuniao-06-pessoas-em-recife.jpg"
+ },
+ "2026/06/area-de-convivencia-sala-reuniao-recife.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2026/06/area-de-convivencia-sala-reuniao-recife",
+  "alpha": false,
+  "color": "#e8e8e8",
+  "og": "/media/og/2026-06-area-de-convivencia-sala-reuniao-recife.jpg"
+ },
+ "2026/06/fachada-do-predio-estrutura-.jpg": {
+  "type": "image",
+  "w": 1400,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "base": "/media/2026/06/fachada-do-predio-estrutura-",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2026-06-fachada-do-predio-estrutura-.jpg"
+ },
+ "2026/08/Capa-Blog-Eventos-politicos-em-Recife.jpg": {
+  "type": "image",
+  "w": 825,
+  "h": 550,
+  "widths": [
+   480,
+   800,
+   825
+  ],
+  "base": "/media/2026/08/capa-blog-eventos-politicos-em-recife",
+  "alpha": false,
+  "color": "#082858",
+  "og": "/media/og/2026-08-capa-blog-eventos-politicos-em-recife.jpg"
+ },
+ "2026/06/auditorio-30pessoas_convivencia.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2026/06/auditorio-30pessoas_convivencia",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2026-06-auditorio-30pessoas_convivencia.jpg"
+ },
+ "2026/06/auditorio-30pessoas_fachada.jpg": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2400
+  ],
+  "base": "/media/2026/06/auditorio-30pessoas_fachada",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2026-06-auditorio-30pessoas_fachada.jpg"
+ },
+ "2018/05/Curso-auxiliar-veterinário.jpg": {
+  "type": "image",
+  "w": 960,
+  "h": 540,
+  "widths": [
+   480,
+   800,
+   960
+  ],
+  "base": "/media/2018/05/curso-auxiliar-veterinario",
+  "alpha": false,
+  "color": "#f8f8f8",
+  "og": "/media/og/2018-05-curso-auxiliar-veterinario.jpg"
+ },
+ "2018/05/lancamento-livro-anderson_1.jpg": {
+  "type": "image",
+  "w": 960,
+  "h": 720,
+  "widths": [
+   480,
+   800,
+   960
+  ],
+  "base": "/media/2018/05/lancamento-livro-anderson_1",
+  "alpha": false,
+  "color": "#686868",
+  "og": "/media/og/2018-05-lancamento-livro-anderson_1.jpg"
+ },
+ "2018/05/foto_evento.jpg": {
+  "type": "image",
+  "w": 1200,
+  "h": 680,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "base": "/media/2018/05/foto_evento",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2018-05-foto_evento.jpg"
+ },
+ "2018/06/banner-blog-auditorios-recife_ok.jpg": {
+  "type": "image",
+  "w": 1688,
+  "h": 584,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1688
+  ],
+  "base": "/media/2018/06/banner-blog-auditorios-recife_ok",
+  "alpha": false,
+  "color": "#8898b8",
+  "og": "/media/og/2018-06-banner-blog-auditorios-recife_ok.jpg"
+ },
+ "2018/06/banner-auditorio.jpg": {
+  "type": "image",
+  "w": 1688,
+  "h": 584,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1688
+  ],
+  "base": "/media/2018/06/banner-auditorio",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2018-06-banner-auditorio.jpg"
+ },
+ "2018/06/banner-contato-auditoriosrecife.jpg": {
+  "type": "image",
+  "w": 1688,
+  "h": 584,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1688
+  ],
+  "base": "/media/2018/06/banner-contato-auditoriosrecife",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2018-06-banner-contato-auditoriosrecife.jpg"
+ },
+ "2018/06/banner-faq.jpg": {
+  "type": "image",
+  "w": 1688,
+  "h": 584,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1688
+  ],
+  "base": "/media/2018/06/banner-faq",
+  "alpha": false,
+  "color": "#384858",
+  "og": "/media/og/2018-06-banner-faq.jpg"
+ },
+ "2018/05/IMG_3773.jpg": {
+  "type": "image",
+  "w": 2016,
+  "h": 1512,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000,
+   2016
+  ],
+  "base": "/media/2018/05/img_3773",
+  "alpha": false,
+  "color": "#181818",
+  "og": "/media/og/2018-05-img_3773.jpg"
+ },
+ "2018/06/cropped-icone-site-auditoriosrecife.jpg": {
+  "type": "image",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   160,
+   320,
+   480
+  ],
+  "base": "/media/2018/06/cropped-icone-site-auditoriosrecife",
+  "alpha": false,
+  "color": "#f8f8f8"
+ },
+ "2018/06/banner-pesquisar-auditorio_ok.jpg": {
+  "type": "image",
+  "w": 1688,
+  "h": 584,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1688
+  ],
+  "base": "/media/2018/06/banner-pesquisar-auditorio_ok",
+  "alpha": false,
+  "color": "#384878",
+  "og": "/media/og/2018-06-banner-pesquisar-auditorio_ok.jpg"
+ },
+ "2018/06/banner-solicitar-orcamento.jpg": {
+  "type": "image",
+  "w": 1688,
+  "h": 584,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1688
+  ],
+  "base": "/media/2018/06/banner-solicitar-orcamento",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2018-06-banner-solicitar-orcamento.jpg"
+ },
+ "2018/06/depoimentos_auditoriosrecife.jpg": {
+  "type": "image",
+  "w": 1688,
+  "h": 584,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1688
+  ],
+  "base": "/media/2018/06/depoimentos_auditoriosrecife",
+  "alpha": false,
+  "color": "#080808",
+  "og": "/media/og/2018-06-depoimentos_auditoriosrecife.jpg"
+ },
+ "2019/01/topo-imagem-auditoriosrecife.jpg": {
+  "type": "image",
+  "w": 1902,
+  "h": 504,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1902
+  ],
+  "base": "/media/2019/01/topo-imagem-auditoriosrecife",
+  "alpha": false,
+  "color": "#082858",
+  "og": "/media/og/2019-01-topo-imagem-auditoriosrecife.jpg"
+ }
+}
