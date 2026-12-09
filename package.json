@@ -11,11 +11,11 @@
     "import:wp": "tsx scripts/import-wp.ts",
     "media": "tsx scripts/media.ts",
     "build": "tsx scripts/build.ts",
-    "dev": "npm run build && wrangler dev",
-    "preview": "npm run build && wrangler dev --remote",
+    "dev": "wrangler dev",
+    "preview": "wrangler dev --remote",
     "typecheck": "tsc -p tsconfig.json && tsc -p src/client && tsc -p src/worker",
     "check": "npm run typecheck && npm run build && tsx scripts/check.ts",
-    "deploy": "npm run build && tsx scripts/deploy.ts"
+    "deploy": "tsx scripts/deploy.ts"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261207.1",

@@ -4,6 +4,9 @@
   "main": "src/worker/index.ts",
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat"],
+  // gera /dist antes de todo `wrangler deploy`, `versions upload` e `dev` —
+  // é o que faz o deploy pelo GitHub (Workers Builds) funcionar sem comando de build no painel
+  "build": { "command": "npm run build", "watch_dir": ["src", "content"] },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
@@ -13,6 +16,8 @@
     "run_worker_first": ["/api/*"]
   },
   "observability": { "enabled": true },
+  // mantém as variáveis cadastradas no painel (Settings → Variables) a cada deploy
+  "keep_vars": true,
   // Domínio: descomente após apontar o DNS da zona para a Cloudflare
   // "routes": [
   //   { "pattern": "www.auditoriosrecife.com.br", "custom_domain": true },

@@ -17,7 +17,7 @@ npm install
 
 | Comando | O que faz |
 | --- | --- |
-| `npm run dev` | Gera o site em `dist/` e sobe o `wrangler dev` (`http://localhost:8787`) |
+| `npm run dev` | Sobe o `wrangler dev` (`http://localhost:8787`); o wrangler gera `dist/` antes e refaz ao editar `src/` ou `content/` |
 | `npm run build` | Gera o site em `dist/` (páginas, CSS/JS com hash, sitemap, robots, llms.txt, feed, `_headers`, `_redirects`) |
 | `npm run check` | Typecheck, build e validação (links quebrados, `alt`, títulos, H1 único, JSON-LD) |
 | `npm run media` | Converte `media-src/` em AVIF/WebP responsivos, imagens OG, MP4/WebM e ícones (incremental) |
@@ -41,9 +41,18 @@ src/worker/     Worker da Cloudflare: /api/lead (formulários) e /api/health
 
 ## Deploy na Cloudflare
 
+O `wrangler.jsonc` tem `build.command`, então todo `wrangler deploy` gera `dist/` antes de publicar. Não é preciso comando de build separado.
+
+**Pelo GitHub (Workers Builds):** no painel, Workers & Pages → Create → Import a repository. Nome do Worker: `auditorios-recife` (igual ao `name` do `wrangler.jsonc`). Build command: vazio. Deploy command: `npx wrangler deploy`. Cada push na branch de produção publica o site.
+
+**Pela máquina:**
+
 1. Copie `.env.example` para `.env` e preencha `CLOUDFLARE_API_TOKEN` (permissão **Workers Scripts: Edit**) e `CLOUDFLARE_ACCOUNT_ID`. O `.env` está no `.gitignore` e nunca deve ser commitado.
 2. `npm run deploy`. O primeiro deploy publica em `auditorios-recife.<conta>.workers.dev`.
-3. Domínio próprio: com a zona `auditoriosrecife.com.br` na Cloudflare, descomente `routes` em `wrangler.jsonc` e rode o deploy de novo. A URL canônica é `https://www.auditoriosrecife.com.br`. Crie uma regra de redirecionamento (Rules → Redirect Rules) de `https://auditoriosrecife.com.br/*` para `https://www.auditoriosrecife.com.br/${1}` com status 301.
+
+**Variáveis e segredos:** os segredos (abaixo) e as variáveis cadastradas no painel (Settings → Variables and Secrets) são mantidos a cada deploy (`keep_vars`). As `vars` do `wrangler.jsonc` são reaplicadas em todo deploy; para mudar uma delas, altere o arquivo.
+
+**Domínio próprio:** com a zona `auditoriosrecife.com.br` na Cloudflare, descomente `routes` em `wrangler.jsonc` e rode o deploy de novo. A URL canônica é `https://www.auditoriosrecife.com.br`. Crie uma regra de redirecionamento (Rules → Redirect Rules) de `https://auditoriosrecife.com.br/*` para `https://www.auditoriosrecife.com.br/${1}` com status 301.
 
 ### Formulários (orçamento e contato)
 
